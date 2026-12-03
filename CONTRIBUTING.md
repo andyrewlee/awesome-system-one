@@ -6,6 +6,7 @@ Open a PR with one line in the matching section:
 - [name](url) - One sentence on what it does. Extra tags if they help choose.
 ```
 
+- Keep the description to one short sentence: what it is, and what sets it apart. Skip leaderboard ranks, star counts and dates (they go stale), but keep caveats a user needs, like a non-permissive license.
 - Alphabetical within a section.
 - Prefer a working repo over a landing page.
 - The entry should run a System One model, implement the request shape, or help evaluate, route, or compare them.
