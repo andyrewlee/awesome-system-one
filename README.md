@@ -358,6 +358,7 @@ Agents and tools where a System One model picks the action and code runs it.
 - [AnyDecisionModel](https://github.com/mattt/AnyDecisionModel) - Swift package with one typed-decision API over local MLX, Core AI and llama.cpp models or the Jev API.
 - [AutoGPT TypeSafe blocks](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/backend/backend/blocks/typesafe) - Choice, Score and Noul blocks for AutoGPT Platform workflows, billed to the user's own TypeSafe key.
 - [BAML](https://github.com/BoundaryML/baml) - Agent programming language whose standard library ships TypeSafe Jev and OpenAI Decisions clients.
+- [Buddy Jev action](https://buddy.works/docs/integrations/typesafe) - Pipeline action for Buddy.Works that asks Jev one score, choice or yes/no question about the run and exports the answer and its confidence as variables that later actions branch on.
 - [dbt-decisions](https://github.com/dbt-labs/dbt-decisions) - Official dbt Labs package for running System One decisions inside SQL.
 - [decisions (R)](https://cran.r-project.org/web/packages/decisions/index.html) - R package that sends texts and images to TypeSafe, OpenAI, OpenRouter, Microsoft Foundry or any SystemOne-format server, one tidymodels-style row per input.
 - [DSPy](https://dspy.ai/current/tutorials/jev_decisions/) - Choice, Noul and Score as experimental DSPy output types, plus ReAnchor, an optimizer that fits their thresholds and weights to the program's metric.
