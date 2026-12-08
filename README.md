@@ -65,7 +65,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [Jeffan-31b-1710](https://huggingface.co/tattrongvu/Jeffan-31b-1710) - Full Gemma-4-31B fine-tune in a family that runs from 4B to 31B across Qwen3.5, Qwen3.8, Gemma 4 and Inkling-2-Mini bases.
 - [Jeva](https://github.com/LiQiiiii/Jeva) - NUS model that encodes each candidate independently for permutation-stable decisions over up to 2,048 options, with an explicit "none applies" probability.
 - [JevEmbed](https://github.com/HITsz-TMG/JevEmbed) - HIT-TMG's recipe for turning an embedding model into a decision model with `choice` / `score` / `noul` heads.
-- [Jeveration](https://huggingface.co/linlinlinlinsdada/Jeveration) - Decision paradigm applied to image generation: a whole 512×512 image returned as one joint decision in a single forward pass.
+- [Jeveration](https://github.com/Carol-lyh/Jeveration) - Decision paradigm applied to image generation: a frozen VLM returns a whole 512×512 image as one joint decision in a single forward pass, and the same checkpoint does image-to-image and dense prediction.
 - [JevK5](https://github.com/allebee/jevk5) - Open-weight Jev alternative (4B and 9B) serving `/v1/systemone`, trained by two-teacher distillation.
 - [jevlike](https://github.com/vinnylarouge/jevlike) - Trains a small one-pass scorer that returns one probability per option over a changing list of text options.
 - [Jev-Omni](https://huggingface.co/akhilaaa3/Jev-Omni) - Gemma 4 12B classifier that takes text, image, audio or video and returns a probability per option. One question per call, best under ~20 options.
