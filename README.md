@@ -43,6 +43,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [d3](https://huggingface.co/vllm-sr/d3-ultra) - vLLM-SR's decision models (27B to 0.6B) over text, JSON, images and video, adding `box` grounding and `track` outputs, with a free hosted API.
 - [decider](https://github.com/Mapika/decider) - Qwen3.5 and Gemma-4 fine-tunes plus training-free readouts of larger chat models, served on TypeSafe `/v1/systemone`.
 - [Decisio](https://opendecisio.com) - Open Gemma 4 decision family whose [tuned-commit variants](https://huggingface.co/tachara-ai/Decisio-12b-tuned-commit-think) reason briefly only on low-confidence items.
+- [DecisionGator](https://github.com/CarlFreeAiEngineer/DecisionGator) - DeBERTa-v3-large decision head shipped as one offline native library with bindings for seven languages, so Java, C#, Go and Node programs get yes/no and pick-one decisions with no Python, server or network.
 - [deepopen](https://github.com/deepopen-com/deepopen) - Multilingual System 1 SDK on upstream Laya checkpoints, with a router, choice/score/noul presets and calibration reporting, as a library or CLI.
 - [dgem](https://github.com/GoogleCloudPlatform/dgem) - Google Cloud's zero-shot decision model on DiffusionGemma that answers policy templates in one diffusion pass, with a hesitation score for abstention.
 - [Dialog-DCN-1](https://github.com/PolyAI-LDN/dialog-dcn-1) - PolyAI's open audio decision models (E4B, 7B, 30B-A3B) that answer multiple-choice questions about recorded or live calls.
