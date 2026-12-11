@@ -60,6 +60,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [hs-decide-1-flash](https://huggingface.co/hindsight-ai/hs-decide-1-flash) - Hindsight AI's first decision model, a flash-sized release.
 - [imajev](https://huggingface.co/mohit67890/imajev-4b) - Qwen3.5 vision-LoRA family (2B/4B/9B plus GGUF) that ImageJevBench credits with leading open weights.
 - [inkling-2-mini-decision](https://huggingface.co/eltokh7/inkling-2-mini-decision) - "System 1.5" on Inkling-2-Mini: looped-transformer adaptive depth with conformal risk control and a calibrated System-2 escalation head.
+- [Inola Decider Open](https://huggingface.co/inola-ai/Inola-Decider-Open) - Open-weight 3.8B decision model that returns calibrated answer probabilities in a single forward pass, without text generation. Apache-2.0.
 - [Intern-Decision](https://huggingface.co/collections/internlm/intern-decision) - Shanghai AI Lab's multimodal family (0.8B/2B/4B on Qwen3.5) returning an answer distribution per question in one pass over text and images.
 - [iota-decide-4b](https://huggingface.co/macrocosm-os/iota-decide-4b-v0.4) - Macrocosmos AI's Qwen3.5-4B decision model, trained with streaming DiLoCo across 16 consumer RTX A4000s over the open internet.
 - [Jebadiah v2.1](https://huggingface.co/frontier-infra/jebadiah-27b-v2-1) - Frontier Infra's LoRA pair (27B and 9B) that assigns a probability directly to each option, with GGUF and MLX builds.
@@ -156,6 +157,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [Gemini Decision 1](https://aistudio.google.com/docs/decisions-api) - Google DeepMind's hosted decision model taking text, images, audio, video and PDFs in one input, with up to 1,000 questions per request.
 - [GLiDE](https://fastino.ai) - Fastino's 0.4B–27B single-pass decision models distilled from reasoning teachers, hosted and as [open weights](https://huggingface.co/fastino/GLiDE-27B) under the Fastino Community License (free below a revenue cap, not OSI).
 - [HeyGen Decision 1](https://developers.heygen.com/docs/models/heygen-decision) - HeyGen's typed-decision API over text, JSON, images, audio or video, with up to 400 named questions per request. Trial keys and OAuth are not accepted.
+- [Inola Decider](https://inola.ai/docs/models/decider/) - Decision model that returns answer probabilities in a single forward pass, without text generation, and detects when the answer is absent from the input text. Free plan.
 - [Instinct](https://github.com/SerendipityOneInc/instinct) - ZooWork's decision API: training-free readouts of frozen Qwen3.8-27B and Qwen3.5-4B, plus a tuned 4B with open weights.
 - [Jev](https://typesafe.ai) - TypeSafe's System One model: Choice, Score and Noul over a state in one request, trained with RLCD. Hosted API; weights unpublished.
 - [Jev Router](https://openrouter.ai/typesafe/jev-router) - TypeSafe's Jev-based router that picks the best model and reasoning effort for each request.
