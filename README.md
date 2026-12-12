@@ -264,7 +264,7 @@ Agents and tools where a System One model picks the action and code runs it.
 - [agentconnect](https://github.com/agentconnect-md/agentconnect) - Multi-agent collaboration across Slack, Telegram and GitHub, using Jev for agent routing, model selection and support triage.
 - [Astra-Ares](https://github.com/miuuyy/Astra-Ares) - Experimental patched Codex CLI where Jev judges each step and turns GPT-6's thinking effort up or down mid-task.
 - [BLIP-Live-Jev](https://github.com/SalesforceAIResearch/BLIPLiveJev) - Salesforce's controller that decides when a streaming-video assistant should speak, leaving the answer to another model. Weights CC BY-NC.
-- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local decision engine with a cheap-to-strong cascade, ECE/Brier calibration tracking and SystemOne-protocol interop.
+- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local decision engine with a cheap-to-strong cascade, ECE/Brier calibration tracking, SystemOne-protocol interop (`POST /v1/systemone`), pre-trained head packs and an MCP server.
 - [FluidInference/FluidUse](https://github.com/FluidInference/FluidUse) - Local computer use on Apple Silicon: Laya for on-device typed decisions and CUA-S1-FORMS for form filling via the macOS Accessibility API.
 - [Foreman](https://github.com/thruwire/foreman) - Jev as a fast supervisor over slower coding agents, judging whether work is complete, requirements met, tests sufficient, or a human needed.
 - [hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) - Jev skill suite for Hermes, Claude Code and Codex: model routing, memory, compaction, skill selection, computer and browser use.
