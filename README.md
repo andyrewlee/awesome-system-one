@@ -69,6 +69,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [Jeff-1.1](https://huggingface.co/jgeuter/Jeff-1.1-Qwen-4B) - The Inner Jev paper authors' model family (4B/12B/31B) applying its recipe. CC BY-NC 4.0 weights. Not the `jeff` runtime or Jeffan.
 - [Jeffan-31b-1710](https://huggingface.co/tattrongvu/Jeffan-31b-1710) - Full Gemma-4-31B fine-tune in a family that runs from 4B to 31B across Qwen3.5, Qwen3.8, Gemma 4 and Inkling-2-Mini bases.
 - [Jeva](https://github.com/LiQiiiii/Jeva) - NUS model that encodes each candidate independently for permutation-stable decisions over up to 2,048 options, with an explicit "none applies" probability.
+- [JevAlt](https://github.com/mertkayacs/jevalt) - Open 4B decision models for English, Turkish and German (Deem-4B, Karar-4B, Wähler-4B) behind a `/v1/systemone` server, with a probability for every option and a Q4_K_M build that runs on a CPU in about 3 GB of RAM.
 - [JevEmbed](https://github.com/HITsz-TMG/JevEmbed) - HIT-TMG's recipe for turning an embedding model into a decision model with `choice` / `score` / `noul` heads.
 - [Jeveration](https://github.com/Carol-lyh/Jeveration) - Decision paradigm applied to image generation: a frozen VLM returns a whole 512×512 image as one joint decision in a single forward pass, and the same checkpoint does image-to-image and dense prediction.
 - [JevK5](https://github.com/allebee/jevk5) - Open-weight Jev alternative (4B and 9B) serving `/v1/systemone`, trained by two-teacher distillation.
