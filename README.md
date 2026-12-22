@@ -69,7 +69,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [Jeff-1.1](https://huggingface.co/jgeuter/Jeff-1.1-Qwen-4B) - The Inner Jev paper authors' model family (4B/12B/31B) applying its recipe. CC BY-NC 4.0 weights. Not the `jeff` runtime or Jeffan.
 - [Jeffan-31b-1710](https://huggingface.co/tattrongvu/Jeffan-31b-1710) - Full Gemma-4-31B fine-tune in a family that runs from 4B to 31B across Qwen3.5, Qwen3.8, Gemma 4 and Inkling-2-Mini bases.
 - [Jeva](https://github.com/LiQiiiii/Jeva) - NUS model that encodes each candidate independently for permutation-stable decisions over up to 2,048 options, with an explicit "none applies" probability.
-- [JevAlt](https://github.com/mertkayacs/jevalt) - Open 4B decision models for English, Turkish and German (Deem-4B, Karar-4B, Wähler-4B) behind a `/v1/systemone` server, with a probability for every option and a Q4_K_M build that runs on a CPU in about 3 GB of RAM.
+- [JevAlt](https://github.com/mertkayacs/jevalt) - Open 4B decision models for English, Turkish and German behind a `/v1/systemone` server; the quantized builds run on a CPU in about 3 GB of RAM.
 - [JevEmbed](https://github.com/HITsz-TMG/JevEmbed) - HIT-TMG's recipe for turning an embedding model into a decision model with `choice` / `score` / `noul` heads.
 - [Jeveration](https://github.com/Carol-lyh/Jeveration) - Decision paradigm applied to image generation: a frozen VLM returns a whole 512×512 image as one joint decision in a single forward pass, and the same checkpoint does image-to-image and dense prediction.
 - [JevK5](https://github.com/allebee/jevk5) - Open-weight Jev alternative (4B and 9B) serving `/v1/systemone`, trained by two-teacher distillation.
@@ -273,7 +273,7 @@ Agents and tools where a System One model picks the action and code runs it.
 - [agentconnect](https://github.com/agentconnect-md/agentconnect) - Multi-agent collaboration across Slack, Telegram and GitHub, using Jev for agent routing, model selection and support triage.
 - [Astra-Ares](https://github.com/miuuyy/Astra-Ares) - Experimental patched Codex CLI where Jev judges each step and turns GPT-6's thinking effort up or down mid-task.
 - [BLIP-Live-Jev](https://github.com/SalesforceAIResearch/BLIPLiveJev) - Salesforce's controller that decides when a streaming-video assistant should speak, leaving the answer to another model. Weights CC BY-NC.
-- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local decision engine with a cheap-to-strong cascade, ECE/Brier calibration tracking, SystemOne-protocol interop (`POST /v1/systemone`), pre-trained head packs and an MCP server.
+- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local decision engine with a cheap-to-strong cascade, ECE/Brier calibration tracking, SystemOne-protocol interop, pre-trained head packs and an MCP server.
 - [FluidInference/FluidUse](https://github.com/FluidInference/FluidUse) - Local computer use on Apple Silicon: Laya for on-device typed decisions and CUA-S1-FORMS for form filling via the macOS Accessibility API.
 - [Foreman](https://github.com/thruwire/foreman) - Jev as a fast supervisor over slower coding agents, judging whether work is complete, requirements met, tests sufficient, or a human needed.
 - [hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) - Jev skill suite for Hermes, Claude Code and Codex: model routing, memory, compaction, skill selection, computer and browser use.
@@ -505,7 +505,7 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [jev-ood-calibration](https://github.com/scienthoon/jev-ood-calibration) - Independent calibration test on tasks Jev cannot have seen: 900 rule-generated tickets plus public benchmarks, with ECE noise floors and a temperature refit.
 - [jev-phishing-bench](https://github.com/anisselbd/jev-phishing-bench) - Jev vs Claude Haiku 4.5 on 2,000 phishing emails: accuracy, calibration, latency, and cost, reproducible.
 - [jev-rerank-bench](https://github.com/anessbelbati/jev-rerank-bench) - Jev vs Cohere Rerank 4, zerank-2 and a chat baseline on 14 datasets, raw responses saved; nDCG@10 is a tie, not a win.
-- [JevOss](https://github.com/mertkayacs/jevoss) - Runs 16 suites and five request-perturbation probes against any `/v1/systemone` server, fits temperatures and conformal sets on your own labels, and compares two runs with paired bootstrap intervals.
+- [JevOss](https://github.com/mertkayacs/jevoss) - Perturbation probes for any `/v1/systemone` server, with temperature and conformal fits on your own labels and paired bootstrap comparisons between runs.
 - [Judgment, not generation](https://www.harness.io/blog/judgment-not-generation-rebuilding-our-ai-api-classifier-on-jev) - Harness rebuilt its API classifier on Jev yes/no questions: about 1,200× cheaper, with every error in the 0.3–0.8 probability band.
 - [Measure Before You Train](https://arxiv.org/abs/2610.32955) - Inbox-routing study where ~200 labels give logistic regression the best accuracy, yet a hosted decision model ties it statistically on every field.
 - [MedDM-Bench](https://arxiv.org/abs/2612.05872) - 7,515 linked chest X-ray and record encounters: decision models answer 10× faster, but a calibrated generative model wins on risk prediction.
