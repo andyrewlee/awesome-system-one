@@ -86,6 +86,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [KnowLine](https://huggingface.co/PelaAI/KnowLine-31B-Gen2) - PelaAI's Gemma-4-31B-it fine-tunes trained in a self-evolving, agent-driven loop, in a family from 0.8B to 35B-A3B.
 - [Laya](https://github.com/NandhaKishorM/laya) - Multilingual non-autoregressive engine for typed choice/score/noul over 100+ languages in one pass. Its typed-decisions checkpoint is the base for community fine-tunes.
 - [LemonDecider](https://huggingface.co/inclusionAI/LemonDecider) - Ant Group inclusionAI's 4B multimodal decision model on Qwen3.5, with its 1.2M-row training mix and per-row license evidence published.
+- [Lev-3B](https://huggingface.co/cisco-ai/lev-3b) - Cisco's decision model for logs, covering anomaly detection and ATT&CK technique classification. [Paper](https://arxiv.org/abs/2610.38915)
 - [LightDecision-1](https://github.com/LightDecision/lightdecision-1) - CUHK's 4B and 27B multimodal decision models that score free-text options in parallel branches with a permutation-equivariant head, so option order can't shift the result.
 - [liquamen](https://huggingface.co/plantwaterer/liquamen) - Anonymous solo line (plantwaterer) on Gemma-4-31B-it whose kudhab member is distilled from karpo's output probabilities, with per-source license tables and recipes.
 - [Logits Sigma-1 Duo](https://huggingface.co/logitshq/Logits-Sigma-1-Duo) - Single-GPU ensemble averaging KnowLine-31B-Gen1 and d3-ultra, with full license disclosure and an admission the public index was partly used for selection.
@@ -121,6 +122,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [ReJev](https://github.com/Joe-rq/ReJev) - Independent LoRA reproduction of Jev-style post-training on MiniCPM5-2B with a sealed holdout and significance tests. Covers single-letter `choice` only.
 - [RSI-Jev](https://github.com/Shanghua-Gao/RSI-Jev) - Self-improving research loop where AI agents pre-register predictions, train decision models and retire their own champions, publishing failures too.
 - [Sarvam Prism](https://huggingface.co/sarvamai/prism) - Sarvam AI's 105B MoE (10B active) for typed decisions in English and Indic languages. Needs a custom FP8 runtime and ~120 GB of GPU memory.
+- [SenseNova-Decision-4B](https://huggingface.co/sensenova/SenseNova-Decision-4B) - SenseTime's multimodal decision model over text, images and video that also returns bounding boxes and event start/end times.
 - [Shield-Jev](https://github.com/ant-intl/Shield-Jev-1.0) - Ant International's 9B and 27B risk and compliance models that score whole checklists in one pass and abstain when no option applies. [Paper](https://arxiv.org/abs/2612.21442)
 - [Sieve](https://huggingface.co/sthanika-ai/Sieve-31B-v4) - Decision family from sthanika-ai (0.8B–31B) whose 31B is a full fine-tune reading option letters with bidirectional global attention.
 - [Smaug-Decisions](https://huggingface.co/abacusai/Smaug-Decisions) - Abacus.AI's 4B Gemma-4-E4B decision model over audio, images and text, with a 0.7B audio-only fast tier.
@@ -185,6 +187,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [Tazo](https://tazolabs.com) - Audio-native decision model: raw call audio in, a calibrated probability per caller-defined option, no transcript. Open [weights](https://huggingface.co/tazolabs/tazo-decision-v1) are Apache.
 - [Trio-Spark](https://github.com/machinefi/trio-spark) - MachineFi's hosted `/v1/systemone` decision model for text, images or sampled video frames. Closed weights.
 - [wity-1](https://wity.alphanimble.com/) - Alphanimble's hosted decision model with an auto-reasoning mode. Closed API.
+- [Zoom Decisions](https://developers.zoom.us/docs/ai-services/decisions/) - Zoom's hosted decision API for yes/no, choice and score questions over text and images, in standard and Pro tiers.
 
 ### Extraction models
 
@@ -203,6 +206,7 @@ Run one, or turn any open model into one. Same request shape, no new training.
 - [djev](https://github.com/Davipar/djev-dev) - DiffusionGemma plus vLLM: an inference method rather than new weights, with native image inputs and a hosted API.
 - [Flide](https://github.com/OmniJev/Flide) - Decision-model inference engine that forks the shared state exactly per question, giving up to 9.5× over vLLM and SGLang with bit-identical answers ([paper](https://arxiv.org/abs/2610.42148)).
 - [hunch](https://github.com/undrgrnd-labs/hunch) - Embedding-based systemone proxy that distills a teacher decision model into vector space, giving decisions without a model call.
+- [ippon](https://github.com/sqwishai/ippon) - Sqwish's Mac runtime for local decision models over text, images, audio and video, with an MCP server for coding agents.
 - [jeff](https://github.com/logan-markewich/jeff) - Self-hosted drop-in on GLiFormer 400M that speaks the TypeSafe request shape.
 - [jevmlx](https://github.com/bnsd55/jevmlx) - Jev-style constrained decisions for any MLX model on Apple Silicon, scoring every allowed answer in one pass so output is valid by construction.
 - [jev-visual](https://github.com/hr98w/jev-visual) - Educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos.
@@ -482,6 +486,8 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [MMLU-Pro](https://github.com/TIGER-AI-Lab/MMLU-Pro) - Harder MMLU successor with 10-option questions. Used in Jev vs Luna Decisions comparisons.
 - [MuSR](https://github.com/Zayne-sprague/MuSR) - Multistep soft-reasoning MCQs (murder mysteries, object placements, team allocation). Used in Jev vs Luna Decisions comparisons.
 - [PhishNChips](https://huggingface.co/datasets/AreLit/PhishNChips) - 2,000-email phishing benchmark plus a grid showing how system-prompt config swings detection. A Jev Decision Index component.
+- [safeagents-judge-bench](https://huggingface.co/datasets/harness-hub/safeagents-judge-bench) - Real coding-agent tool calls to allow or block, labeled mostly by a panel of models.
+- [SWE-Decision](https://huggingface.co/datasets/uchicagobooth/SWE-Decision) - Chicago Booth's training dataset of program-testing and model-routing decisions, with probability labels as well as outcomes.
 - [ToolRet](https://github.com/mangopy/tool-retrieval-benchmark) - ACL 2025 tool-retrieval benchmark: 7.6k tasks over a 43k-tool corpus, scored by nDCG@10. A Jev Decision Index component.
 - [When2Call](https://aclanthology.org/2025.naacl-long.174/) - Evaluates when to call a tool, ask a follow-up, or admit the tools can't answer. A Jev Decision Index component.
 - [WinoGrande](https://github.com/allenai/winogrande) - Pronoun-resolution commonsense MCQs, adversarially filtered. Used in Jev vs Luna Decisions comparisons.
@@ -491,6 +497,8 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [Arize decision-model benchmark](https://arize.com/blog/decision-model-benchmark/) - Eight decision models on hallucination detection, evaluator suites and routing; negated phrasing collapses ROC AUC for several (Liquid d1 0.92→0.17).
 - [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646) - Across 27,740 tax, contract and pharmacovigilance items, two open 27B models match Jev's AUROC, while Jev alone flips labels on 1% of repeat requests. [Code](https://github.com/shaman-narayanasamy/system-one-eval)
 - [Calibrated Decisions at Scale](https://arxiv.org/abs/2609.24052) - 27 Jev questions coded 195,857 police crash narratives, audited against 2,416 blinded human judgments.
+- [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](https://arxiv.org/abs/2611.22949) - Many decision models match frontier LLMs on contact-center classification, but most rarely choose the no-answer option.
+- [Decision Models as Policy Gates for Coding Agents](https://arxiv.org/abs/2611.02155) - Writing each rule with examples and counterexamples helps decision models catch more risky tool calls, usually with fewer false alarms.
 - [Decision Models as Rerankers](https://arxiv.org/abs/2611.35121) - 19 decision models against nine commercial rerankers on 35 test sets; the best match top rerankers at 20–45% of the cost.
 - [Escalate or Close](https://arxiv.org/abs/2611.08229) - In two-tier web-attack triage, Jev and Clef escalate at least 97.6% of every held-out attack family but also 37% of benign look-alikes.
 - [Frontier quality at 1% of the cost](https://airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers/) - Airbnb's production classifier benchmark: Jev is the most accurate off-the-shelf model under 100 ms, but a fine-tuned Gemma4-E2B on logprobs beats everything tested.
@@ -583,7 +591,9 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [Latency doesn't lie: Jev is (probably) Qwen3.5-35B-A3B!](https://modaic.dev/blog/latency-doesnt-lie) - Latency, throughput and tokenizer fingerprints, checked against known-backbone controls, point to Qwen3.5-35B-A3B under Jev.
 - [Model jaggedness](https://docs.typesafe.ai/model-jaggedness) - First-party failure modes: literal reading, math, dates, indirection, distractors, option order, generation. Keep arithmetic in code.
 - [Nudging Decision Models](https://arxiv.org/abs/2611.09264) - Three decision models pick a preselected default 97.5–99.9% of the time and react more to automatic than reflective nudges, the reverse of reasoning LLM agents.
+- [Order-Blind, or Just Blind to the Test?](https://arxiv.org/abs/2612.34397) - Jev passes the standard position-bias test while still favoring one option slot, because the test averages the middle slots.
 - [Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206) - Adapts six prompt optimizers to tune per-option descriptions for Jev; agentic rewriters gain most, up to +15.6 points on 199-tool MetaTool. [Code](https://github.com/BjBodner/decision-model-prompt-optimizers)
+- [Reading Right, Acting Wrong](https://arxiv.org/abs/2610.18579) - Most wrong agent actions by System One models follow a correct reading of the state; the failure is in combining the facts.
 - [Reducing Order Sensitivity in Decision Models](https://arxiv.org/abs/2611.31174) - Tree attention treats options as parallel branches, reaching order invariance at ≤1.1 points of accuracy, even without retraining.
 - [Removing Position Bias in Decision Models](https://arxiv.org/abs/2612.17970) - Prefix-trie masking fails on hybrid Qwen3.5 because Gated DeltaNet state leaks across options; Rev models isolate it for order invariance by construction. [Weights](https://huggingface.co/collections/delip/rev-gen1)
 - [Reproducible LoRA Inference Through Deterministic Split-K Reduction](https://arxiv.org/abs/2611.10334) - vLLM's atomic Split-K LoRA kernels make replayed probabilities drift but rarely flip decisions; a deterministic Triton kernel removes the drift.
