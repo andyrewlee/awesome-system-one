@@ -444,6 +444,7 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [fast-decisions](https://huggingface.co/datasets/fastino/fast-decisions) - Fastino's held-out suite of 17 operational domains scoring Jev, SemIf, Laya and GLiFormer on the same inputs. First-party to GLiNER2.5-Decide.
 - [ForecastBench](https://forecastbench.org/) - Probabilistic forecasts of real future events, scored with difficulty-adjusted Brier as outcomes resolve.
 - [Image JevBench](https://benchmarkheaven.com/image-jev-bench) - Held-out image-decision suite with mostly sealed items, frozen hashes and contamination tracking.
+- [InstinctBench](https://github.com/naturalintell/instinctbench) - 1.4 million finance and regulatory decisions of 92 kinds from public records, comparing fast and reasoning models; no expert has read the real-error items, and one kind is non-commercial.
 - [JevAdvBench](https://arxiv.org/abs/2609.31142) - Adversarial benchmark for the class: black-box attacks flip 46.3% of Jev's correct decisions and 34.0–51.7% on eight open models.
 - [JEVal](https://arxiv.org/abs/2610.03935) - Bilingual suite of 11,257 instances over 36 datasets plus multi-turn episodes; finds decision models overstate probabilities and lose episode success as errors accumulate.
 - [jevals](https://github.com/openlayer-ai/jevals) - Openlayer's agent evals and guardrails as Jev decisions, one request per trace, runnable locally on Kev or Laya.
