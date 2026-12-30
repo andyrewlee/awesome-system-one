@@ -193,6 +193,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 
 - [CalOn](https://github.com/extraordinarylab/calon) - 0.6B encoder for zero-shot entity, relation and event extraction that returns exact spans with calibrated probabilities.
 - [Clairic](https://developers.cloudflare.com/workers-ai/models/clairic/) - Cloudflare's open-weights System One extraction model that fills spans, numbers, dates, estimates and forecasts, each with `confidence` and `p_null`.
+- [Inola Resolver](https://inola.ai/docs/models/resolver/) - Hosted model that answers open-ended questions with verbatim spans, offsets and confidence scores, plus the probability that the text does not contain the answer. Closed weights. [Benchmarks](https://github.com/inola-ai/model-evals/tree/main/models/resolver)
 - [LingDT-Decision-Extract-4B](https://huggingface.co/antdigital-ai/LingDT-Decision-Extract-4B) - Ant Digital's open 4B model that extracts schema-named spans with character offsets and answers choice, noul and score in the same prefill. No license stated. [Paper](https://arxiv.org/abs/2612.26357)
 - [ReDefiNER](https://github.com/Jungroo-AI/redefiner) - 0.8B non-generative span extractor that follows an editable plain-English rulebook of types, rules and precedence; runs on CPU.
 
