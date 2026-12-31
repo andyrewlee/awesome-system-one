@@ -101,6 +101,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [MiniCPM-OCR-Jev](https://huggingface.co/openbmb/MiniCPM-OCR-Jev) - OpenBMB's 2B on Qwen3.5 that scores whether a candidate OCR result for a text, formula or table region is correct.
 - [Mizan-27B](https://huggingface.co/AlicanKiraz0/Mizan-27B-Turkish-Legal-Decision-Model) - Turkish legal-domain 27B decision model on Qwen3.6-27B with a demo Space. CC BY-NC.
 - [MJev-Spatial](https://huggingface.co/mindlab-research/MJev-Spatial-4B) - 4B spatial decision model that answers distances and image points as coarse-to-fine candidate choices, read through the backbone's own attention.
+- [MOBIUS-1](https://huggingface.co/vllm-sr/mobius-1) - vLLM-SR's decision models over text, images, video and PDFs, with add-on extensions for extraction, source checking, relations, boxes and tracking.
 - [NanoJev](https://github.com/TianyuCodings/NanoJev) - 0.6B Jev replica on Qwen3-0.6B with decision heads, shipping the weights, dataset and end-to-end training pipeline.
 - [Nemotron 3.5 Decision](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16) - NVIDIA's open 8B bidirectional decision model: up to 256 options and 512 questions per request over 128K-token inputs, in BF16 and NVFP4.
 - [NeoHorse-Jev-4B](https://huggingface.co/TokenRhythm/NeoHorse-Jev-4B) - Prefill-only multimodal decision model on TokenRhythm's NeoHorse-1-4B backbone (itself from Qwen3.5-4B), with a paper.
@@ -114,7 +115,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [OpenThai-SystemOne](https://huggingface.co/iapp/OpenThai-SystemOne) - 0.8B Thai-language decision model from the OpenThaiGPT org (iapp), with GGUF, an Ollama build and a demo Space.
 - [OTel-2.0-Decision](https://huggingface.co/farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit) - Telecom decision model on 4-bit Gemma-4-26B-A4B from the Open Telco AI family, with a paper and AMD and H100 serving recipes.
 - [Phocinae](https://github.com/Phocinae/Phocinae-Largha-150M-v1) - Largha-150M, a 144M English-first bilingual decision model on mmBERT-small with calibrated answers robust to option reordering.
-- [Piccolo-27B](https://huggingface.co/agentscope-ai/Piccolo-27B) - AgentScope's (Alibaba) English/Chinese decision model for tool review and context selection, with bidirectional attention, wired into the QwenPaw agent stack.
+- [Piccolo1.5](https://huggingface.co/agentscope-ai/Piccolo1.5-27B) - AgentScope's (Alibaba) vision-language decision models for agents, choosing tools, selecting context and checking screens, with an optional second pass through shared layers.
 - [PlayJev](https://github.com/OmniJev/PlayJev) - 0.8B multimodal Jev-like model that plays GUI games directly from raw pixels.
 - [Quyet](https://huggingface.co/chinhnc/Quyet-1.2-Large) - Gemma 4 decision family (Tiny to 31B) with a separate option head, served via the `quyet` Python package.
 - [Qwen-Audio-3.1-Jev](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) - Audio decision model on a Qwen3.5-35B-A3B backbone with choice, noul and score heads, plus a streaming Tiny build. CC BY-NC-SA.
@@ -193,8 +194,8 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 
 - [CalOn](https://github.com/extraordinarylab/calon) - 0.6B encoder for zero-shot entity, relation and event extraction that returns exact spans with calibrated probabilities.
 - [Clairic](https://developers.cloudflare.com/workers-ai/models/clairic/) - Cloudflare's open-weights System One extraction model that fills spans, numbers, dates, estimates and forecasts, each with `confidence` and `p_null`.
-- [Inola Resolver](https://inola.ai/docs/models/resolver/) - Hosted model that answers open-ended questions with verbatim spans, offsets and confidence scores, plus the probability that the text does not contain the answer. Closed weights. [Benchmarks](https://github.com/inola-ai/model-evals/tree/main/models/resolver)
-- [LingDT-Decision-Extract-4B](https://huggingface.co/antdigital-ai/LingDT-Decision-Extract-4B) - Ant Digital's open 4B model that extracts schema-named spans with character offsets and answers choice, noul and score in the same prefill. No license stated. [Paper](https://arxiv.org/abs/2612.26357)
+- [Inola Resolver](https://inola.ai/docs/models/resolver/) - Hosted model that answers open-ended questions with verbatim quotes and offsets, plus the probability that the text holds no answer. [Benchmarks](https://github.com/inola-ai/model-evals/tree/main/models/resolver)
+- [LingDT-Decision-Extract-4B](https://huggingface.co/antdigital-ai/LingDT-Decision-Extract-4B) - Ant Digital's open 4B model that extracts schema-named spans with character offsets and answers choice, noul and score in the same prefill. The newer [Decision-Fast-1.1](https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.1) can also select several correct options in one pass. No license stated on either. [Paper](https://arxiv.org/abs/2612.26357)
 - [ReDefiNER](https://github.com/Jungroo-AI/redefiner) - 0.8B non-generative span extractor that follows an editable plain-English rulebook of types, rules and precedence; runs on CPU.
 
 ## Serving & runtimes
@@ -434,6 +435,7 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [Artificial Analysis Decision Index](https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index) - Six weighted evals combined into a Decision Score (accuracy minus Brier) plus an invariance metric, with cost and latency as separate axes.
 - [AS1Bench](https://arxiv.org/abs/2612.22634) - Tencent's 15,696 agent-lifecycle decisions (skill choice, memory, verification, safety) across 18 models; items from real agent trajectories score lower. [Data](https://huggingface.co/datasets/tencent/AS1Bench)
 - [AudioJevBench](https://benchmarkheaven.com/audio-jev-bench) - Audio decision suite (intent, escalation, command safety, sentiment, urgency, speaker verification, sound events), mostly sealed items.
+- [Cyber-Jev-Bench](https://github.com/inclusionAI/cyber-jev-bench) - Ant Group's text and vision leaderboards for cybersecurity decisions, from alert triage to agent tool permissions. Test items are private.
 - [DecisionBench](https://huggingface.co/datasets/akhilaaa3/decision-bench) - Two 80-scenario tiers, rules-based (medium) and judgment-call (hard), with a cost-per-decision axis. What Jev-Omni reports on.
 - [Decision-Bench / Argo-Bench](https://github.com/TextQLLabs/Decision-Bench) - TextQL's benchmark (unrelated to the dataset above) where frontier LLM agents take typed actions on a simulated 235-table warehouse, graded by their consequences.
 - [DecisionBench (delegation)](https://arxiv.org/abs/2605.19099) - Measures emergent delegation in long-horizon agent workflows (delegation rate, routing fidelity, vendor self-preference) against a perfect-delegation ceiling 15–31 points above measured.
@@ -445,7 +447,7 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [fast-decisions](https://huggingface.co/datasets/fastino/fast-decisions) - Fastino's held-out suite of 17 operational domains scoring Jev, SemIf, Laya and GLiFormer on the same inputs. First-party to GLiNER2.5-Decide.
 - [ForecastBench](https://forecastbench.org/) - Probabilistic forecasts of real future events, scored with difficulty-adjusted Brier as outcomes resolve.
 - [Image JevBench](https://benchmarkheaven.com/image-jev-bench) - Held-out image-decision suite with mostly sealed items, frozen hashes and contamination tracking.
-- [InstinctBench](https://github.com/naturalintell/instinctbench) - 1.4 million finance and regulatory decisions of 92 kinds from public records, comparing fast and reasoning models; no expert has read the real-error items, and one kind is non-commercial.
+- [InstinctBench](https://github.com/naturalintell/instinctbench) - Finance, legal, healthcare and other professional decisions built from public records, comparing one-step and reasoning models. No expert panel has reviewed the items, and one decision type is non-commercial.
 - [JevAdvBench](https://arxiv.org/abs/2609.31142) - Adversarial benchmark for the class: black-box attacks flip 46.3% of Jev's correct decisions and 34.0–51.7% on eight open models.
 - [JEVal](https://arxiv.org/abs/2610.03935) - Bilingual suite of 11,257 instances over 36 datasets plus multi-turn episodes; finds decision models overstate probabilities and lose episode success as errors accumulate.
 - [jevals](https://github.com/openlayer-ai/jevals) - Openlayer's agent evals and guardrails as Jev decisions, one request per trace, runnable locally on Kev or Laya.
@@ -507,6 +509,7 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [Glance](https://github.com/yoheinakajima/glance) - Reads yes/no, pick-one and rating answers from a frozen open VLM's logits, with preregistered comparisons against hosted models on fresh photos.
 - [GongCue](https://www.gong.io/blog/gongcue-fast-decision-model-sales-conversations) - Gong's internal 9B decision model for sales calls, compared on real production questions against its LLM pipeline, Jev, d3 and pplx-decider. Weights not released.
 - [gwskills](https://arxiv.org/abs/2612.10543) - A Jev router asking one yes/no question per skill restores skill loading that a large library breaks, from 8% to 96% of sessions on SkillsBench.
+- [Human-Readable Values Improve Hallucination Detection by Decision Models](https://arxiv.org/abs/2612.46346) - Writing dates, times and amounts in plain form helps decision models catch replies that a tool result doesn't support. [Code](https://github.com/kofoworola/jev-format-study)
 - [Janus](https://github.com/FirasSX914/Janus) - Measures a confidence threshold on your labeled data, then routes Jev vs a larger model. Ships no default: on Banking77 routing wins; on Web of Science it says do not route.
 - [Jev and the return of the zero-shot classifier](https://www.glean.com/blog/jev-zero-shot-classifier) - Glean tests Jev against its production LLM baselines: much better expert routing and faster, but a weak reranker that ties most candidates.
 - [jev-behavior-study](https://github.com/RINNECODER/jev-behavior-study) - Independent probe of Jev 1.13.0's option-order bias, lost-in-the-middle facts, and wrong actions from correct prerequisites, with raw payloads.
@@ -571,10 +574,12 @@ Boards and suites to compare on, the datasets inside them, and probes of known f
 - [Beyond Ranking](https://arxiv.org/abs/2611.11480) - Jev reranks ahead of dedicated cross-encoders but is overconfident, and a two-parameter recalibration fixes most of it.
 - [Can the Confidence and Decisions of System 1 Models Be Trusted?](https://arxiv.org/abs/2611.12521) - Audit of seven open decision models: runtime confidence is a fixed rescaling of the top probability, and batching questions silently changes answers.
 - [Careful with your Decisions](https://arxiv.org/abs/2612.11370) - A decision model sharing a backbone with a provider's LLM is a cheap surrogate for jailbreaking, injecting and distilling that LLM.
+- [ChoiceBreak](https://arxiv.org/abs/2612.47668) - Jailbreak that makes decision models write harmful text by having them repeatedly choose the next word.
 - [Clone-Invariant Choice Heads](https://arxiv.org/abs/2611.39947) - Five paraphrased clones of a wrong option cut accuracy from 96% to 57%; training-free and adapter fixes recover up to 24 points.
 - [Coherent Probabilities for Vision Decision Models](https://arxiv.org/abs/2611.30096) - Vision decision models are under-additive at every scale; training on regrouped options shrinks the gap without accuracy loss.
 - [Confidence Is Not a Promise](https://arxiv.org/abs/2610.36311) - Point-estimate thresholds broke the promised accuracy in 147 of 190 evaluations, while Learn then Test kept it in all. [Code](https://github.com/pcbrom/typed-deciders-audit)
 - [Confident, Not Calibrated](https://arxiv.org/abs/2612.00235) - Calibration audit of Laya: only 28% of items keep their answer across 11 option orders, and its shipped temperatures make calibration worse.
+- [DECIBEL](https://arxiv.org/abs/2612.41429) - Audits decision models for judging biases against the backbones they were trained from; answer order and authority cues persist most. [Code](https://github.com/DECIBEL-Audit/DECIBEL)
 - [Decision Hijacking](https://arxiv.org/abs/2609.28613) - Prompt injection shifts Jev's action probabilities but rarely makes it pick the attacker's target, even with adaptive attacks.
 - [Decision Models Are Fast but Lenient Judges](https://arxiv.org/abs/2612.12159) - Scale AI finds Jev accepts 37% of wrong answers to questions it solves itself; a reference answer, not rewording, fixes it.
 - [Decision Models vs. LLMs as Rubric Judges: Cheaper, Faster, and Wrong in the Same Places](https://arxiv.org/abs/2609.29769) - Rao & Callison-Burch (2026). LLM judges cost 16–357× more than Jev or Perplexity's Decider yet repeat over 85% of their most confident errors, capping cascade gains.
