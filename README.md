@@ -139,6 +139,7 @@ Trained decision models, hosted or open weights: state in, typed answers out.
 - [this-that-model-1.0](https://arxiv.org/abs/2609.23886) - Paper on flock-io's 2B typed decision model: ~30 ms decisions at "a millionth of a cent", but arithmetic collapses (0.560).
 - [THX-01](https://huggingface.co/doofz/THX-01) - HAL-X's 322M multilingual encoder that answers typed questions and also returns numeric extractions, excerpts and citations. 1,024-token input limit.
 - [THX-02](https://www.modelscope.cn/posts/438137) - HAL-X's 4.5B multimodal Qwen3.5-based decision model with an on-demand 60M thinking adapter. Successor to THX-01, ModelScope-first.
+- [THX-03 Lite](https://huggingface.co/HAL-X-AI/THX-03-Lite) - HAL-X's multimodal decision model that can mark the sentences an answer rests on, pull exact values from text and PDFs, and draw boxes on images.
 - [TinyDecide](https://huggingface.co/TheREZOR/TinyDecide) - 10M-parameter ELECTRA-small decision model with 4-bit engines for the browser, Python, Rust and an 8 MB ESP32-S3 microcontroller.
 - [Torchcast Decision](https://huggingface.co/torchcast-ai/torchcast-decision-31b) - Torchcast AI's 4B–31B family whose 31B Gemma-4 fine-tune leads JevBench's capability board. The 12B and 27B are CC BY-NC.
 - [Turion Jev 31B](https://huggingface.co/turion-ai/turion-jev-31b) - Turion AI's Gemma-4-31B-it LoRA-soup fine-tune, decontaminated against the public suite, also hosted at $0.021/M on Turion's API.
